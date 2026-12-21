@@ -1,0 +1,33 @@
+{
+  "name": "stepladder",
+  "version": "1.0.0",
+  "description": "A browser extension for job hunting. It reads a job post, suggests how to present your real experience for it (never adding what you haven't done), drafts a cover letter, fills the basic fields of an application form for you to check, and keeps track of every application. Uses your own AI key. It never submits anything.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/stepladder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/stepladder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/stepladder/issues"
+  },
+  "keywords": [
+    "job-search",
+    "resume",
+    "cover-letter",
+    "browser-extension",
+    "job-applications",
+    "chrome-extension"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs"
+  }
+}

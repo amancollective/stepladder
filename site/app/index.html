@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stepladder</title>
+<link rel="icon" href="icons/icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden></div>
+<div class="shell">
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/"><img src="logo.svg" alt="Stepladder" width="150" height="38"></a>
+    <a href="#/new" class="btn primary new">Add a job post</a>
+    <a href="#/" data-nav="apps">Applications <span class="count" id="due-count" hidden></span></a>
+    <a href="#/resume" data-nav="resume">Your resume</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="demo.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

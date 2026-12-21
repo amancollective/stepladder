@@ -1,0 +1,35 @@
+name: Something's broken
+description: Stepladder isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Reading a job post
+        - Fitting my resume
+        - The cover letter
+        - Filling a form
+        - The application tracker
+        - Exporting to PDF or Word
+        - Installing the extension
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which site the job post or form was on, which browser you use, and what went wrong. Never paste your API key, and change your personal details in anything you paste. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Chrome on a Mac

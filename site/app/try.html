@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try Stepladder on a job post</title>
+<link rel="icon" href="icons/icon.svg">
+<link rel="stylesheet" href="try.css">
+</head>
+<body>
+<div class="bar">This is a made-up job board, to try Stepladder's side panel. On the right is the panel as it looks in Chrome. <a href="index.html">Your applications</a></div>
+<div class="split">
+  <main class="board">
+    <p class="crumbs">Jobs in Columbus, OH</p>
+    <article>
+      <h1>Store Operations Lead</h1>
+      <p class="co">Northgate Retail · Columbus, OH · Full time</p>
+      <div id="post"></div>
+    </article>
+    <form class="apply" id="apply">
+      <h2>Apply for this job</h2>
+      <div class="grid">
+        <label>First name * <input name="first_name" autocomplete="given-name"></label>
+        <label>Last name * <input name="last_name" autocomplete="family-name"></label>
+        <label>Email * <input name="email" type="email"></label>
+        <label>Phone <input name="phone" type="tel"></label>
+        <label for="loc">Where are you based?</label><input id="loc" name="location">
+        <label>LinkedIn profile <input name="urls[LinkedIn]" type="url"></label>
+        <label>Current employer <input name="company"></label>
+      </div>
+      <label>Why Northgate? <textarea rows="3" name="why"></textarea></label>
+      <button type="submit">Submit application</button>
+      <p class="note" id="note" hidden>This is a made-up form, so nothing was sent.</p>
+    </form>
+  </main>
+  <iframe class="panel" src="panel.html" title="Stepladder side panel"></iframe>
+</div>
+<script src="lib/fill.js"></script>
+<script src="try.js"></script>
+</body>
+</html>
